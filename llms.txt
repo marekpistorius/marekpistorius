@@ -6,4 +6,5 @@
 ## Content
 
 - [Latest Articles](https://journal.maniu.eu): Our most recent stories across all categories. 
+- [Latest Projects](https://dev.maniu.eu): Our most recent projects. 
 
